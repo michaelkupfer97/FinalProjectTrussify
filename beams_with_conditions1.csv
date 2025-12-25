@@ -1,0 +1,2 @@
+beam_id,width,height,load_x,load_val,A,B,C,D,F,x_D
+9999.0,1.79,4.93,1.68,4.93,"(0, 0)","(np.float64(1.79), 0)","(np.float64(1.68), np.float64(4.93))","(np.float64(1.68), np.float64(4.93))","(np.float64(1.68), 0)",1.68
